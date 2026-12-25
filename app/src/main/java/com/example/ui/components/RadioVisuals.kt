@@ -359,6 +359,10 @@ fun CdmxGoldSilverSkylineLayer(
             modifier = Modifier
                 .height(134.dp),
         )
+        // Dos gatitos pequeños en silueta dorada/plateada caminando despacio por la base
+        WalkingSkylineKittens(
+            modifier = Modifier.align(Alignment.BottomCenter),
+        )
     }
 }
 
