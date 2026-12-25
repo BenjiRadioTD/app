@@ -1,0 +1,102 @@
+<resources>
+    <string name="app_name">Benji Radio</string>
+    <string name="station_full_name">Benji Radio Tendencia Digital</string>
+    <string name="station_brand_short">Benji Radio</string>
+    <string name="station_brand_subtitle">TENDENCIA DIGITAL</string>
+    <string name="station_slogan">DONDE LOS CLÁSICOS NO PASAN DE MODA, AQUÍ VIVEN</string>
+    <string name="station_location">Transmitiendo desde el Centro Histórico de la Ciudad de México</string>
+    <string name="station_location_short">Centro Histórico, CDMX</string>
+
+    <!-- Navigation -->
+    <string name="nav_live">En Vivo</string>
+    <string name="nav_schedule">Programación</string>
+
+    <!-- Status Indicators -->
+    <string name="status_live_cdmx">EN VIVO DESDE CDMX</string>
+    <string name="status_connecting">Conectando...</string>
+    <string name="status_paused">En pausa</string>
+    <string name="status_offline">Señal fuera de línea</string>
+    <string name="status_unconfigured">Configura tu URL de transmisión</string>
+
+    <!-- Player Controls -->
+    <string name="cd_station_logo">Emblema de Benji Radio Tendencia Digital</string>
+    <string name="cd_studio_backdrop">Cabina de transmisión con vista al Centro Histórico de la Ciudad de México</string>
+    <string name="cd_play">Reproducir radio en vivo</string>
+    <string name="cd_pause">Pausar radio</string>
+    <string name="cd_mute">Silenciar audio</string>
+    <string name="cd_unmute">Activar audio</string>
+    <string name="cd_volume_slider">Control de volumen</string>
+    <string name="cd_signal_settings">Ajustes de señal y transmisión</string>
+    <string name="cd_refresh_metadata">Actualizar canción ahora</string>
+    <string name="cd_equalizer">Ecualizador de audio</string>
+
+    <string name="label_volume">Volumen</string>
+    <string name="label_muted">Silenciado</string>
+
+    <!-- Now Playing / Metadata Card -->
+    <string name="section_now_playing">AHORA SUENA</string>
+    <string name="welcome_message">Bienvenido a nuestra cabina en el corazón de la capital. Sube el volumen y disfruta los clásicos eternos.</string>
+    <string name="metadata_fetching">Actualizando pista...</string>
+    <string name="metadata_live_chip">METADATOS EN VIVO</string>
+    <string name="metadata_waiting_stream">Esperando señal de audio</string>
+    <string name="metadata_no_url_hint">Agrega tu URL Icecast o Shoutcast en Ajustes para mostrar la canción y el artista en tiempo real.</string>
+    <string name="metadata_unavailable">Metadatos de pista no disponibles en este momento</string>
+    <string name="metadata_unknown_artist">Artista no especificado</string>
+    <string name="metadata_error_prefix">Sin lectura de pista</string>
+    <string name="metadata_updated_seconds">Actualizado hace %1$ds</string>
+    <string name="metadata_updated_just_now">Actualizado ahora</string>
+    <string name="metadata_poll_interval">Cada %1$ds</string>
+    <string name="action_configure_stream">Configurar señal</string>
+    <string name="action_retry_stream">Reintentar</string>
+
+    <!-- Social & Interaction -->
+    <string name="section_connect">CONECTA CON CABINA</string>
+    <string name="action_whatsapp_greeting">Enviar Saludo por WhatsApp</string>
+    <string name="social_facebook">Facebook</string>
+    <string name="social_instagram">Instagram</string>
+    <string name="social_x">X</string>
+    <string name="social_youtube">YouTube</string>
+    <string name="social_threads">Threads</string>
+    <string name="social_website">Página web</string>
+    <string name="social_zeno">Zeno</string>
+    <string name="cd_cdmx_skyline">Silueta dorada del Centro Histórico de la Ciudad de México: Bellas Artes, Torre Latinoamericana, Catedral Metropolitana y Palacio Nacional</string>
+    <string name="greeting_sheet_title">Enviar saludo en vivo</string>
+    <string name="greeting_sheet_subtitle">Comparte un mensaje o pide tu clásico favorito para la cabina de Benji Radio.</string>
+    <string name="greeting_input_label">Tu saludo o dedicatoria</string>
+    <string name="greeting_input_placeholder">¡Saludos desde la Roma! Pongan un clásico de los 80s…</string>
+    <string name="greeting_send_whatsapp">Abrir en WhatsApp</string>
+    <string name="greeting_share_other">Compartir por otra app</string>
+    <string name="greeting_default_text">¡Hola Benji Radio Tendencia Digital! Les mando un saludo escuchándolos en vivo desde…</string>
+    <string name="error_open_link">No se pudo abrir el enlace en este dispositivo.</string>
+
+    <!-- Schedule -->
+    <string name="section_schedule_title">Programación del Día</string>
+    <string name="section_schedule_subtitle">Horario local de la Ciudad de México (CDMX)</string>
+    <string name="schedule_now_badge">AL AIRE</string>
+    <string name="schedule_next_label">A continuación</string>
+    <string name="schedule_expand">Ver horarios del día</string>
+    <string name="schedule_collapse">Ocultar horarios</string>
+    <string name="schedule_cdmx_clock">%1$s hrs CDMX</string>
+
+    <!-- Stream Settings Sheet -->
+    <string name="settings_title">Ajustes de Señal</string>
+    <string name="settings_subtitle">Conecta tu transmisión real (Icecast, Shoutcast, MP3 o AAC) y el lector dinámico de canciones.</string>
+    <string name="settings_stream_url_label">URL de transmisión (streaming)</string>
+    <string name="settings_stream_url_placeholder">https://tu-servidor-radio.com/stream</string>
+    <string name="settings_metadata_url_label">URL de metadatos JSON (opcional)</string>
+    <string name="settings_metadata_url_placeholder">https://tu-servidor/status-json.xsl</string>
+    <string name="settings_metadata_url_hint">Si se deja vacío, la app lee automáticamente metadatos ICY o status-json.xsl del stream.</string>
+    <string name="settings_poll_interval_label">Frecuencia de actualización</string>
+    <string name="settings_whatsapp_label">Número de WhatsApp (opcional)</string>
+    <string name="settings_whatsapp_placeholder">5215512345678</string>
+    <string name="settings_save">Guardar señal</string>
+    <string name="settings_clear">Limpiar URL</string>
+    <string name="settings_saved_feedback">Ajustes de señal guardados</string>
+    <string name="settings_invalid_url">Ingresa una URL válida que empiece con http:// o https://</string>
+    <string name="settings_close">Cerrar</string>
+    <string name="settings_stream_info_title">Compatibilidad de metadatos</string>
+    <string name="settings_stream_info_body">Admite títulos inline Icecast/Shoutcast (Icy-MetaData), respuestas JSON status-json.xsl, stats?json=1 y endpoints personalizados con campos title/artist/song.</string>
+
+    <!-- Footer -->
+    <string name="footer_copyright">© 2026 Benji Radio Tendencia Digital</string>
+</resources>

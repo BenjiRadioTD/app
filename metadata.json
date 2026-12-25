@@ -1,0 +1,6 @@
+{
+  "name": "Benji Radio",
+  "description": "Benji Radio Tendencia Digital — DONDE LOS CLÁSICOS NO PASAN DE MODA, AQUÍ VIVEN. Radio en vivo desde el Centro Histórico de la Ciudad de México con metadatos de canción en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
